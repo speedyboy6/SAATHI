@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>State Camporee 2026 — Photo Frame Generator | SAATHI</title>
+  <meta name="description"
+    content="Create and share your official 24th State Camporee 2026 photo frame — Together for a Greener Tomorrow, Panampilly College Ground, Chalakudy, Thrissur." />
+  <meta name="theme-color" content="#3B6036" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Full-Page Illustrated Outdoor Parchment Backdrop (strictly decorative, never exported) -->
+  <div class="scenic-backdrop" aria-hidden="true">
+    <!-- Top watercolor sage washes & subtle map trail / sparkles -->
+    <svg class="scenic-top-svg" viewBox="0 0 1440 540" preserveAspectRatio="xMidYMin slice"
+      xmlns="http://www.w3.org/2000/svg">
+      <!-- Top-left sage watercolor hills -->
+      <path d="M0,0 L480,0 C385,78 245,62 145,138 C78,190 25,182 0,168 Z" fill="#C7D5AE" opacity="0.72" />
+      <path d="M0,128 C95,108 175,152 268,196 C168,238 78,242 0,278 Z" fill="#B5C798" opacity="0.54" />
+      <path d="M0,255 C62,248 122,272 175,305 C110,322 50,330 0,342 Z" fill="#D5DFBE" opacity="0.55" />
+
+      <!-- Top-center & top-right sage wash -->
+      <path d="M510,0 C630,36 740,28 850,0 Z" fill="#CBD8B3" opacity="0.65" />
+      <path d="M900,0 L1440,0 L1440,245 C1335,188 1215,112 1085,72 C990,42 940,18 900,0 Z" fill="#BFD0A2"
+        opacity="0.68" />
+      <path d="M1190,155 C1295,148 1380,192 1440,228 L1440,340 C1355,310 1265,245 1190,155 Z" fill="#CFE0B7"
+        opacity="0.48" />
+
+      <!-- Right-margin dotted map path & location pin -->
+      <path d="M1346,296 C1392,312 1416,368 1368,408 C1328,442 1378,492 1434,486" fill="none" stroke="#859C6D"
+        stroke-width="2.6" stroke-dasharray="6 7" stroke-linecap="round" opacity="0.84" />
+      <g transform="translate(1378, 258)" opacity="0.92">
+        <path d="M16,0 C7.2,0 0,7.2 0,16 C0,27.2 16,42 16,42 C16,42 32,27.2 32,16 C32,7.2 24.8,0 16,0 Z" fill="#476D40"
+          stroke="#2B4927" stroke-width="1.5" />
+        <circle cx="16" cy="16" r="5.8" fill="#F4F1E4" />
+      </g>
+
+      <!-- Decorative sparkles -->
+      <g fill="none" stroke="#8FA274" stroke-width="2.2" stroke-linecap="round" opacity="0.82">
+        <path d="M1308,255 L1308,275 M1298,265 L1318,265" />
+        <path d="M1275,286 L1275,298 M1269,292 L1281,292" />
+        <path d="M210,418 L210,434 M202,426 L218,426" />
+        <path d="M840,468 L840,486 M831,477 L849,477" />
+      </g>
+    </svg>
+
+    <!-- Top-Left Lush Leafy Branch -->
+    <svg class="corner-foliage corner-tl" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#2B4927" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M-12,18 Q58,64 132,144" fill="none" stroke="#3B6036" stroke-width="3.2" stroke-linecap="round" />
+        <path d="M32,48 Q84,26 142,32" fill="none" stroke="#3B6036" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M20,38 C2,10 34,-4 52,24 C45,42 32,46 20,38 Z" fill="#5A7F4C" />
+        <path d="M56,68 C78,40 112,50 92,80 C76,86 64,80 56,68 Z" fill="#6F945E" />
+        <path d="M86,98 C58,104 54,136 88,130 C98,118 98,106 86,98 Z" fill="#466B3E" />
+        <path d="M114,126 C138,108 162,126 138,148 C124,148 116,138 114,126 Z" fill="#7CA06A" />
+        <path d="M88,30 C88,4 122,4 118,34 C106,40 94,38 88,30 Z" fill="#4E7344" />
+        <path d="M128,32 C146,12 172,26 150,48 C138,48 130,40 128,32 Z" fill="#688D58" />
+        <path d="M10,88 C-8,70 12,48 34,68 C32,82 22,90 10,88 Z" fill="#3B6036" />
+      </g>
+    </svg>
+
+    <!-- Top-Right Lush Leafy Branch -->
+    <svg class="corner-foliage corner-tr" viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#254221" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M292,16 Q215,72 135,168" fill="none" stroke="#2B4927" stroke-width="3.4" stroke-linecap="round" />
+        <path d="M235,62 Q178,42 128,54" fill="none" stroke="#2B4927" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M242,56 C268,36 286,62 256,84 C242,80 238,68 242,56 Z" fill="#3B6036" />
+        <path d="M208,82 C178,60 162,88 192,110 C206,106 212,94 208,82 Z" fill="#5A7F4C" />
+        <path d="M180,116 C208,128 214,162 180,152 C168,138 170,126 180,116 Z" fill="#6F945E" />
+        <path d="M150,148 C118,142 108,170 142,178 C154,170 156,158 150,148 Z" fill="#466B3E" />
+        <path d="M174,48 C168,20 136,24 146,56 C158,60 168,56 174,48 Z" fill="#527848" />
+        <path d="M254,124 C276,112 292,138 264,154 C252,148 250,136 254,124 Z" fill="#2B4927" />
+      </g>
+    </svg>
+
+    <!-- Bottom Panoramic Rolling Hills, Tent & Scout Flag (left), Stylized Globe (right) -->
+    <svg class="scenic-bottom-svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice"
+      xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="hillBack" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#D7E0BF" />
+          <stop offset="100%" stop-color="#BACB9B" />
+        </linearGradient>
+        <linearGradient id="hillMid" x1="0" y1="0" x2="1" y2="0.6">
+          <stop offset="0%" stop-color="#9EB782" />
+          <stop offset="55%" stop-color="#7E9C64" />
+          <stop offset="100%" stop-color="#64864F" />
+        </linearGradient>
+        <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#4A703E" />
+          <stop offset="100%" stop-color="#2B4927" />
+        </linearGradient>
+        <linearGradient id="globeSphere" x1="0.2" y1="0.15" x2="0.85" y2="0.88">
+          <stop offset="0%" stop-color="#B0C592" />
+          <stop offset="55%" stop-color="#698B53" />
+          <stop offset="100%" stop-color="#2F4F2B" />
+        </linearGradient>
+      </defs>
+
+      <!-- Layered Rolling Hills -->
+      <path d="M0,138 C165,86 330,132 520,162 C725,194 920,104 1140,118 C1285,127 1375,86 1440,95 L1440,420 L0,420 Z"
+        fill="url(#hillBack)" opacity="0.9" />
+      <path
+        d="M0,192 C215,136 445,216 690,188 C925,160 1120,115 1310,158 C1375,172 1412,164 1440,154 L1440,420 L0,420 Z"
+        fill="url(#hillMid)" opacity="0.94" />
+      <path d="M0,268 C255,232 485,292 750,262 C995,234 1195,212 1440,256 L1440,420 L0,420 Z" fill="url(#hillFront)" />
+      <path d="M0,342 C340,316 610,368 945,338 C1185,318 1330,332 1440,348 L1440,420 L0,420 Z" fill="#233D1F" />
+
+      <!-- Pine Grove on Left Hill -->
+      <g fill="#42673B" opacity="0.94">
+        <polygon points="36,216 58,142 80,216" />
+        <polygon points="41,186 58,122 75,186" />
+        <polygon points="10,228 28,166 46,228" />
+        <polygon points="262,208 278,154 294,208" />
+        <polygon points="284,214 302,148 320,214" />
+        <polygon points="310,220 324,172 338,220" />
+        <polygon points="334,224 346,184 358,224" />
+      </g>
+
+      <!-- Illustrated Camping Tent & Scout Flag (Lower Left) -->
+      <g transform="translate(76, 134)">
+        <!-- Tent shadow -->
+        <ellipse cx="68" cy="86" rx="76" ry="8" fill="#466B3E" opacity="0.4" />
+        <!-- Tent body -->
+        <polygon points="0,84 68,14 136,84" fill="#E6DFC5" stroke="#2B4927" stroke-width="2.4"
+          stroke-linejoin="round" />
+        <polygon points="68,14 136,84 96,84" fill="#CEC5A3" stroke="#2B4927" stroke-width="2" stroke-linejoin="round" />
+        <!-- Tent dark door -->
+        <polygon points="46,84 68,38 86,84" fill="#2B4927" />
+        <!-- Guy lines & poles -->
+        <line x1="68" y1="14" x2="68" y2="2" stroke="#2B4927" stroke-width="2.2" />
+        <line x1="0" y1="84" x2="-14" y2="88" stroke="#2B4927" stroke-width="1.6" />
+        <line x1="136" y1="84" x2="150" y2="88" stroke="#2B4927" stroke-width="1.6" />
+        <!-- Scout Flagpole & Waving Flag -->
+        <line x1="158" y1="84" x2="158" y2="-16" stroke="#2B4927" stroke-width="2.8" stroke-linecap="round" />
+        <path d="M158,-14 C176,-19 192,-8 210,-14 L210,16 C192,22 176,11 158,16 Z" fill="#3B6036" stroke="#2B4927"
+          stroke-width="1.6" />
+        <circle cx="184" cy="1" r="5.2" fill="#F4F1E4" />
+        <path d="M184,-3 L187,1 L184,5 L181,1 Z" fill="#3B6036" />
+      </g>
+
+      <!-- Bottom-Left Framing Leafy Branches -->
+      <g stroke="#1E351A" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M-12,418 Q36,315 88,236" fill="none" stroke="#1E351A" stroke-width="3.6" stroke-linecap="round" />
+        <path d="M16,368 C-16,348 -4,306 32,332 C34,350 26,362 16,368 Z" fill="#5A7F4C" />
+        <path d="M44,324 C80,308 96,342 58,358 C44,350 40,336 44,324 Z" fill="#3B6036" />
+        <path d="M68,282 C34,270 38,232 76,252 C80,268 76,276 68,282 Z" fill="#6F945E" />
+        <path d="M88,252 C114,226 138,246 108,274 C94,274 86,264 88,252 Z" fill="#4A703E" />
+        <path d="M118,386 C132,350 168,360 148,396 C134,398 124,394 118,386 Z" fill="#4E7344" />
+      </g>
+
+      <!-- Bottom-Right Stylized Green/Cream Globe + Cupping Leaves -->
+      <g transform="translate(1312, 304)">
+        <circle cx="0" cy="0" r="118" fill="url(#globeSphere)" stroke="#2B4927" stroke-width="2.6" />
+        <circle cx="0" cy="0" r="111" fill="none" stroke="#F4F1E4" stroke-width="1.6" opacity="0.45" />
+        <!-- Latitude / Longitude hints -->
+        <ellipse cx="0" cy="0" rx="58" ry="116" fill="none" stroke="#DCE4C6" stroke-width="1.2" opacity="0.32" />
+        <path d="M-112,-14 Q0,18 112,-14" fill="none" stroke="#DCE4C6" stroke-width="1.2" opacity="0.32" />
+        <!-- Stylized Continents -->
+        <path
+          d="M-76,-40 C-50,-66 -14,-78 14,-60 C38,-44 22,-18 -2,-14 C-26,-10 -38,10 -22,30 C-8,48 -32,72 -58,54 C-84,36 -96,-16 -76,-40 Z"
+          fill="#E6E9D1" opacity="0.92" />
+        <path d="M36,-70 C74,-56 98,-18 88,24 C80,54 50,82 22,72 C6,64 16,34 30,16 C42,-2 16,-30 28,-54 Z"
+          fill="#E6E9D1" opacity="0.88" />
+        <path d="M-32,-92 C-6,-100 24,-94 38,-78 C18,-70 -8,-68 -28,-76 Z" fill="#E6E9D1" opacity="0.76" />
+      </g>
+
+      <!-- Bottom-Right Framing Leaves around Globe -->
+      <g stroke="#1E351A" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M1446,118 Q1398,195 1372,272" fill="none" stroke="#254221" stroke-width="3.2" stroke-linecap="round" />
+        <path d="M1410,168 C1376,154 1372,188 1404,198 C1416,192 1418,178 1410,168 Z" fill="#5A7F4C" />
+        <path d="M1392,212 C1424,208 1434,240 1396,242 C1386,232 1386,220 1392,212 Z" fill="#3B6036" />
+        <path d="M1218,396 C1194,362 1226,342 1246,380 C1238,392 1228,398 1218,396 Z" fill="#466B3E" />
+        <path d="M1260,388 C1260,352 1294,352 1290,390 C1278,398 1268,398 1260,388 Z" fill="#6F945E" />
+        <path d="M1308,394 C1324,360 1356,374 1336,406 C1322,408 1314,402 1308,394 Z" fill="#3B6036" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- Header & Torn-Parchment Event Badge -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#frameStudio" class="brand-link" aria-label="SAATHI — The Camp Companion">
+        <img src="assets/saathi-logo.jpg" alt="SAATHI — The Camp Companion: You Are Not Alone, We Are With You"
+          class="brand-logo" />
+      </a>
+
+      <nav class="header-nav" aria-label="Page sections">
+        <a href="#frameStudio" class="nav-pill nav-pill-active">Frame Studio</a>
+        <a href="#howItWorks" class="nav-pill">How It Works</a>
+        <a href="#campSpirit" class="nav-pill">Camp Spirit</a>
+      </nav>
+
+      <div class="event-badge" aria-label="State Camporee 2026 at Panampilly College Ground, Chalakudy, Thrissur">
+        <span class="event-badge-title">State Camporee 2026</span>
+        <span class="event-badge-venue">
+          <svg class="venue-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
+          </svg>
+          <span>Panampilly College Ground, Chalakudy, Thrissur</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- Hero Photo Frame Studio -->
+    <section id="frameStudio" class="studio-layout" aria-label="24th State Camporee 2026 Photo Frame Studio">
+      <!-- Left Illustrated Motto Column (Desktop) / Compact Header (Mobile) -->
+      <div class="hero-motto-col">
+        <p class="camp-motto">
+          Together <br />
+          <span class="motto-line-2">for a </span><br />
+          Greener <br />
+          Tomorrow
+        </p>
+        <svg class="motto-brush" viewBox="0 0 210 18" aria-hidden="true">
+          <path d="M4,12 Q95,2 204,9" fill="none" stroke="#6B8E56" stroke-width="5" stroke-linecap="round"
+            opacity="0.72" />
+        </svg>
+        <p class="hero-lead">
+          Frame your Camporee memory with the official 24th State Camporee wreath &amp; share it with your troop.<br>
+          Create your SAATHI memory, share it on social media, and unlock exciting rewards at the camp! 🌿🎁
+        </p>
+      </div>
+
+      <!-- Central Interactive Frame Stage -->
+      <div class="stage-panel">
+        <div id="previewStage" class="preview-stage" role="application"
+          aria-label="Interactive photo frame preview. Drag to pan, pinch or scroll to zoom.">
+          <canvas id="previewCanvas" width="1024" height="1024" class="preview-canvas"></canvas>
+
+          <button type="button" id="emptyStateTrigger" class="empty-overlay" aria-label="Tap or drop your photo here">
+            <span class="empty-ring">
+              <svg class="empty-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="m21 15-5-5L5 21" />
+              </svg>
+              <span class="empty-title">Tap or Drop Photo</span>
+              <span class="empty-sub">Fits inside the circular frame</span>
+            </span>
+          </button>
+
+          <div id="dropIndicator" class="drop-indicator" aria-hidden="true">
+            <span>Drop your photo to place in frame</span>
+          </div>
+
+          <div id="loadingOverlay" class="loading-overlay" aria-live="polite">
+            <span class="spinner" aria-hidden="true"></span>
+            <span>Preparing Camporee frame…</span>
+          </div>
+        </div>
+
+        <p id="gestureHint" class="gesture-hint" hidden>
+          Drag to reposition · Pinch or scroll to zoom
+        </p>
+      </div>
+
+      <!-- Soft Cream Controls Card (matching reference panel) -->
+      <aside class="controls-card" aria-label="Photo Upload and Frame Controls">
+        <!-- Decorative Corner Leaf Sprigs -->
+        <svg class="card-sprig card-sprig-bl" viewBox="0 0 60 60" aria-hidden="true">
+          <path d="M8,52 C14,34 26,24 44,18" fill="none" stroke="#3B6036" stroke-width="2" stroke-linecap="round" />
+          <path d="M16,42 C6,34 12,20 24,28 C24,36 20,40 16,42 Z" fill="#6F945E" stroke="#2B4927" stroke-width="1" />
+          <path d="M28,32 C34,20 48,22 40,34 C34,36 30,35 28,32 Z" fill="#4E7344" stroke="#2B4927" stroke-width="1" />
+        </svg>
+        <svg class="card-sprig card-sprig-br" viewBox="0 0 60 60" aria-hidden="true">
+          <path d="M52,52 C46,34 34,24 16,18" fill="none" stroke="#3B6036" stroke-width="2" stroke-linecap="round" />
+          <path d="M44,42 C54,34 48,20 36,28 C36,36 40,40 44,42 Z" fill="#6F945E" stroke="#2B4927" stroke-width="1" />
+          <path d="M32,32 C26,20 12,22 20,34 C26,36 30,35 32,32 Z" fill="#4E7344" stroke="#2B4927" stroke-width="1" />
+        </svg>
+
+        <div class="card-heading">
+          <span class="card-heading-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+              <circle cx="12" cy="13" r="4" />
+            </svg>
+          </span>
+          <div>
+            <h1 class="card-title">Upload Your Photo</h1>
+            <p class="card-sub">JPG, PNG, WEBP</p>
+          </div>
+        </div>
+
+        <input type="file" id="photoInput" accept="image/jpeg,image/png,image/webp" class="sr-only"
+          aria-label="Upload your photo" />
+
+        <button type="button" id="uploadBtn" class="dropzone-btn">
+          <span class="dropzone-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="17 8 12 3 7 8" />
+              <line x1="12" y1="3" x2="12" y2="15" />
+            </svg>
+          </span>
+          <span id="uploadBtnLabel" class="dropzone-title">Drag &amp; Drop or Click to Upload</span>
+          <span class="dropzone-sub">Processed privately in your browser</span>
+        </button>
+
+        <div class="controls-bar" aria-label="Zoom and reset controls">
+          <div class="zoom-header">
+            <span class="zoom-label">Zoom</span>
+            <span id="zoomValue" class="zoom-readout" aria-live="polite">100%</span>
+          </div>
+
+          <div class="zoom-group">
+            <button type="button" id="zoomOutBtn" class="icon-btn" aria-label="Zoom out" title="Zoom out" disabled>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+            </button>
+
+            <label for="zoomSlider" class="sr-only">Zoom level</label>
+            <input type="range" id="zoomSlider" class="zoom-slider" min="1" max="4" step="0.01" value="1" disabled />
+
+            <button type="button" id="zoomInBtn" class="icon-btn" aria-label="Zoom in" title="Zoom in" disabled>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+            </button>
+          </div>
+
+          <button type="button" id="resetBtn" class="btn btn-reset" disabled>
+            <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+            <span>Reset</span>
+          </button>
+        </div>
+
+        <div class="action-buttons">
+          <button type="button" id="downloadBtn" class="btn btn-primary" disabled>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download</span>
+          </button>
+
+          <button type="button" id="shareBtn" class="btn btn-instagram" disabled>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+            <span>Share to Instagram</span>
+          </button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Camp Spirit Cards Band (inspired by reference bottom motif cards) -->
+    <section id="campSpirit" class="spirit-section" aria-label="Camporee Spirit Highlights">
+      <div class="spirit-grid">
+        <article class="spirit-card">
+          <span class="spirit-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 24c3-5 11-5 11 2 0 6-7 10-11 14-4-4-11-8-11-14 0-7 8-7 11-2Z" fill="#3B6036" />
+              <path d="M7 28c0 9 7 15 15 16-3-4-7-8-8-14-1-4-4-6-7-2Z" fill="#5A7F4C" />
+              <path d="M41 28c0 9-7 15-15 16 3-4 7-8 8-14 1-4 4-6 7-2Z" fill="#5A7F4C" />
+            </svg>
+          </span>
+          <h2 class="spirit-title">Care Corner</h2>
+        </article>
+
+        <article class="spirit-card">
+          <span class="spirit-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M21 11l4-6 4 6M15 20l6-10M33 20l-6-10M11 32l-4-6 6-3M19 36H9M37 32l4-6-6-3M29 36h10M24 39l4-3-4-3"
+                stroke="#2B4927" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <h2 class="spirit-title">Plastic to Purpose</h2>
+        </article>
+
+        <article class="spirit-card">
+          <span class="spirit-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 29c2-11 8-15 12-15s10 4 12 15H12Z" fill="#5A7F4C" stroke="#2B4927" stroke-width="2.4" />
+              <ellipse cx="24" cy="30" rx="18" ry="4" fill="#3B6036" stroke="#2B4927" stroke-width="2.2" />
+              <path d="M16 25h16" stroke="#E9E4CE" stroke-width="2" />
+            </svg>
+          </span>
+          <h2 class="spirit-title">Scout Heritage</h2>
+        </article>
+
+        <article class="spirit-card">
+          <span class="spirit-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 14c6 0 11 2 16 6v19c-5-4-10-6-16-6V14Z" fill="#E9E4CE" stroke="#2B4927" stroke-width="2.4"
+                stroke-linejoin="round" />
+              <path d="M40 14c-6 0-11 2-16 6v19c5-4 10-6 16-6V14Z" fill="#DCE3C4" stroke="#2B4927" stroke-width="2.4"
+                stroke-linejoin="round" />
+              <path d="M12 21h7M12 26h7M29 21h7M29 26h7" stroke="#3B6036" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </span>
+          <h2 class="spirit-title">Reading Nook</h2>
+        </article>
+
+        <article class="spirit-card">
+          <span class="spirit-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="8,36 24,12 40,36" fill="#5A7F4C" stroke="#2B4927" stroke-width="2.4"
+                stroke-linejoin="round" />
+              <polygon points="19,36 24,23 29,36" fill="#2B4927" />
+              <line x1="24" y1="8" x2="24" y2="12" stroke="#2B4927" stroke-width="2.2" />
+            </svg>
+          </span>
+          <h2 class="spirit-title">Fun Zone</h2>
+        </article>
+      </div>
+    </section>
+
+    <!-- Concise 3-Step Guide Strip -->
+    <section id="howItWorks" class="steps-strip" aria-label="How to use the frame generator">
+      <div class="step-pill"><span class="step-num">1</span> Upload JPG, PNG, or WEBP</div>
+      <div class="step-pill"><span class="step-num">2</span> Drag &amp; pinch inside the wreath</div>
+      <div class="step-pill"><span class="step-num">3</span> Download or Share to Instagram</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>24th State Camporee 2026 · Panampilly College Ground, Chalakudy, Thrissur · SAATHI</p>
+  </footer>
+
+  <!-- Fallback Share Modal for Desktop / Unsupported Browsers -->
+  <div id="shareModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="shareModalTitle" class="modal-title">Ready for Instagram!</h2>
+        <button type="button" id="closeModalBtn" class="modal-close" aria-label="Close dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+            aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="modal-body-text">
+        Your high-resolution Camporee frame (<strong>camporee-2026-frame.png</strong>) has been saved to your device.
+        Open Instagram and upload it to your Story, Feed, or Direct message!
+      </p>
+
+      <div class="caption-box">
+        <span class="caption-label">Suggested Caption</span>
+        <p id="captionText" class="caption-text">Together for a Greener Tomorrow! #StateCamporee2026 #Saathi</p>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" id="copyCaptionBtn" class="btn btn-primary">
+          <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+          <span id="copyCaptionLabel">Copy Caption</span>
+        </button>
+
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
+          <span>Open Instagram</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
